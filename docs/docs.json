@@ -1113,6 +1113,20 @@
                 ]
               },
               {
+                "group": "Use Cases",
+                "pages": [
+                  {
+                    "group": "Legal Email Automation",
+                    "pages": [
+                      "use-cases/legal-email-automation/index",
+                      "use-cases/legal-email-automation/openclaw-config",
+                      "use-cases/legal-email-automation/extractor-agent",
+                      "use-cases/legal-email-automation/action-agent"
+                    ]
+                  }
+                ]
+              },
+              {
                 "group": "Tools",
                 "pages": [
                   "tools/apply-patch",
@@ -1764,6 +1778,20 @@
                   "zh-CN/automation/gmail-pubsub",
                   "zh-CN/automation/poll",
                   "zh-CN/automation/auth-monitoring"
+                ]
+              },
+              {
+                "group": "使用案例",
+                "pages": [
+                  {
+                    "group": "法律邮件自动化",
+                    "pages": [
+                      "zh-CN/use-cases/legal-email-automation/index",
+                      "zh-CN/use-cases/legal-email-automation/openclaw-config",
+                      "zh-CN/use-cases/legal-email-automation/extractor-agent",
+                      "zh-CN/use-cases/legal-email-automation/action-agent"
+                    ]
+                  }
                 ]
               },
               {

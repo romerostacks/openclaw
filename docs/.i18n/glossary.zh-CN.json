@@ -298,5 +298,25 @@
   {
     "source": "Testing",
     "target": "测试"
+  },
+  {
+    "source": "Use Cases",
+    "target": "使用案例"
+  },
+  {
+    "source": "Legal Email Automation",
+    "target": "法律邮件自动化"
+  },
+  {
+    "source": "Config: Legal Email Automation",
+    "target": "配置：法律邮件自动化"
+  },
+  {
+    "source": "email-extractor AGENTS.md",
+    "target": "email-extractor AGENTS.md"
+  },
+  {
+    "source": "email-action AGENTS.md",
+    "target": "email-action AGENTS.md"
   }
 ]
